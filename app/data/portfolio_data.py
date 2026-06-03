@@ -93,7 +93,7 @@ portfolio_data = {
     "contact": {
         "phone": "+255699560406",
         "email": "gee930784@gmail.com",
-        "whatsapp": "255684926051",
+        "whatsapp": "255699560406",
         "github": "https://github.com/good-alex",
         "linkedin": "https://www.linkedin.com/in/gee-alex-b78335387"
         #LinkedIn: https: // www.linkedin.com/in / gee-alex-b78335387
